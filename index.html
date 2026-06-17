@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech - Minhas Despesas</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-sans flex flex-col md:flex-row min-h-screen">
+
+    <aside class="w-full md:w-64 bg-gray-900 text-white p-6">
+        <div class="text-2xl font-bold mb-8 text-blue-400">LOGO Fintech</div>
+        <nav class="flex flex-col space-y-4">
+            <a href="#" class="hover:text-blue-400">Dashboard</a>
+            <a href="#" class="hover:text-blue-400">Receitas</a>
+            <a href="#" class="text-blue-400 font-bold border-l-4 border-blue-400 pl-2">Minhas despesas</a>
+            <a href="#" class="hover:text-blue-400">Metas</a>
+            <a href="#" class="hover:text-blue-400">Categorias</a>
+            <a href="#" class="hover:text-blue-400 mt-8">Perfil</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 p-8">
+        
+        <header class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8">
+            <div>
+                <h1 class="text-3xl font-bold text-gray-800">Minhas despesas</h1>
+                <p class="text-gray-500">7 registros em março de 2026</p>
+            </div>
+            <button class="mt-4 md:mt-0 bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+                + Nova despesa
+            </button>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-gray-500 text-sm">Total do mês</h3>
+                <p class="text-2xl font-bold text-gray-800">R$ 3.560</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-gray-500 text-sm">Pagas</h3>
+                <p class="text-2xl font-bold text-green-600">R$ 2.410</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-gray-500 text-sm">Pendentes</h3>
+                <p class="text-2xl font-bold text-red-500">R$ 1.150</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-gray-500 text-sm">Categorias</h3>
+                <p class="text-2xl font-bold text-gray-800">5 tipos</p>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="border-b bg-gray-50 text-gray-600 text-sm">
+                        <th class="p-4">Descrição</th>
+                        <th class="p-4">Categoria</th>
+                        <th class="p-4">Data</th>
+                        <th class="p-4">Pagamento</th>
+                        <th class="p-4">Valor</th>
+                        <th class="p-4">Status</th>
+                        <th class="p-4">Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-b hover:bg-gray-50">
+                        <td class="p-4 font-medium text-gray-800">Conta de luz</td>
+                        <td class="p-4 text-gray-600">Moradia</td>
+                        <td class="p-4 text-gray-600">18/03/26</td>
+                        <td class="p-4 text-gray-600">Boleto</td>
+                        <td class="p-4 text-gray-800 font-medium">R$ 180,00</td>
+                        <td class="p-4"><span class="bg-red-100 text-red-600 py-1 px-3 rounded-full text-xs">Pendente</span></td>
+                        <td class="p-4 text-blue-500 text-sm cursor-pointer">Editar | Excluir</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+</body>
+</html>
